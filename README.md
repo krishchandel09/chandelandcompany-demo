@@ -1,2 +1,3 @@
 # chandelandcompany-demo
 This is my first Git repository 
+ Author - KRISH CHANDEL
